@@ -12,6 +12,15 @@ const nextConfig = {
     ignoreBuildErrors: true,
   },
   images: { unoptimized: true },
+  // The blog archive used to be published as static HTML under /blog/<slug>.html.
+  // Those URLs are still linked from social posts, so they are redirected to the
+  // article route instead of returning a 404.
+  async redirects() {
+    return [
+      { source: '/blog/index.html', destination: '/blog', permanent: true },
+      { source: '/blog/:slug.html', destination: '/blog/:slug', permanent: true },
+    ];
+  },
   // Dev chunk URLs are not content-hashed, so a cached copy outlives an edit.
   async headers() {
     if (process.env.NODE_ENV !== 'development') return [];
