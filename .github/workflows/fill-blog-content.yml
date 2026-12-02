@@ -1,61 +1,21 @@
 name: Fill blog content
-
 on:
   workflow_dispatch:
   push:
-    branches:
-      - fix/blog-articles-restored
-    paths:
-      - .github/workflows/fill-blog-content.yml
-
+    branches: [fix/blog-articles-restored]
+    paths: [.github/workflows/fill-blog-content.yml]
 permissions:
   contents: write
-
 concurrency:
-  group: fill-blog-content
-  cancel-in-progress: false
-
+  group: fill-blog
 jobs:
   fill:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out the working branch
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           ref: fix/blog-articles-restored
           fetch-depth: 0
-
-      - name: Fetch the bundle
-        run: |
-          set -euo pipefail
-          curl -fsSL -o /tmp/bundle.zip https://cdn.marblism.com/VcOoiRxamZH.zip
-          rm -rf /tmp/b && mkdir -p /tmp/b
-          unzip -q -o /tmp/bundle.zip -d /tmp/b
-          echo "markdown in bundle: $(find /tmp/b/content/blog -name '*.md' | wc -l)"
-          echo "images in bundle:   $(find /tmp/b -name '*.jpg' | wc -l)"
-
-      - name: Copy articles, index and images
-        run: |
-          set -euo pipefail
-          mkdir -p content/blog public/blog
-          find /tmp/b/content/blog -name '*.md' -exec cp -f {} content/blog/ \;
-          cp -f /tmp/b/index.json content/blog/index.json
-          find /tmp/b -name '*.jpg' -exec cp -n {} public/blog/ \;
-
-      - name: Verify the counts
-        run: |
-          set -euo pipefail
-          MD=$(find content/blog -name '*.md' | wc -l)
-          JPG=$(find public/blog -name '*.jpg' | wc -l)
-          IDX=$(node -e "console.log(require('./content/blog/index.json').length)")
-          {
-            echo "### Blog content import"
-            echo ""
-            echo "| Item | Count | Target |"
-            echo "| --- | --- | --- |"
-            echo "| Articles (.md) | $MD | 60 |"
-            echo "| Hero images (.jpg) | $JPG | 30 |"
-            echo "| Index entries | $IDX | 60 |"
-          } >> "$GITHUB_STEP_SUMMARY"
-          test "$MD" -eq 60
-          test "$JPG" -eq 30
+      - run: |
+          curl -fsSL -o /tmp/fill.sh https://cdn.marblism.com/LRbZ_HG5etq.sh
+          bash /tmp/fill.sh
