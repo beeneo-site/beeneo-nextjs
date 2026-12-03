@@ -1,0 +1,21 @@
+name: Fill blog content
+on:
+  workflow_dispatch:
+  push:
+    branches: [fix/blog-articles-restored]
+    paths: [.github/workflows/fill-blog-content.yml]
+permissions:
+  contents: write
+concurrency:
+  group: fill-blog
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fix/blog-articles-restored
+          fetch-depth: 0
+      - run: |
+          curl -fsSL -o /tmp/fill.sh https://cdn.marblism.com/LRbZ_HG5etq.sh
+          bash /tmp/fill.sh

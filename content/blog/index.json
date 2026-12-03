@@ -1,0 +1,542 @@
+[
+  {
+    "slug": "as9100-aerospace-quality",
+    "title": "AS9100 for Aerospace Quality: What the Standard Really Asks",
+    "description": "AS9100 translates aerospace expectations into a management system: risk-based thinking, configuration discipline, first-article verification, supplier control and counterfeit-part prevention. Its demands are less paperwork than they are evidence of control.",
+    "kicker": "Aerospace Quality",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "audit-prep-permanent-readiness.jpg"
+  },
+  {
+    "slug": "as9100-configuration-management",
+    "title": "AS9100 Configuration Management: Lessons for Modern Engineering",
+    "description": "Configuration management asks the simplest and hardest question in engineering: do you know exactly what is in your product right now? AS9100's four pillars — identification, change control, status accounting, audit — are the radar that turns complex change from a gamble into a decision.",
+    "kicker": "Aerospace Quality",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "configuration-management-radar-complex-change.jpg"
+  },
+  {
+    "slug": "beyond-waterfall-medtech-hybrid-delivery-models",
+    "title": "Beyond Waterfall: Hybrid Delivery Models for MedTech",
+    "description": "Software-defined medical devices have ended the era of one lifecycle for the whole product. Hybrid delivery models let hardware, algorithms and cloud services move at different speeds under one evidence regime.",
+    "kicker": "MedTech Process",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "data-integrity-in-medtech-why-your-engineering-data-is-a-safety-artifact.jpg"
+  },
+  {
+    "slug": "business-case-lean-compliance-cost-center-speed",
+    "title": "The Business Case for Lean Compliance: From Cost Center to Speed Advantage",
+    "description": "The true cost of traditional compliance hides in link management, rework and audit panic — none of it visible in a budget line. A consolidated, compliance-ready environment converts that cost into speed, because the evidence that satisfies an assessor also shortens every next release.",
+    "kicker": "Enterprise Strategy",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "audit-prep-permanent-readiness.jpg"
+  },
+  {
+    "slug": "competence-management-high-integrity-systems",
+    "title": "Competence Management in High-Integrity Systems",
+    "description": "In high-integrity engineering, competence management is not a soft HR topic but a technical requirement: every defined process is operated by a person, and the strength of the control is bounded by the capability of its operator. Evidence of demonstrated capability is what makes it auditable.",
+    "kicker": "Competence Management",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "skills-gap-analysis-engineering-competence-control.jpg"
+  },
+  {
+    "slug": "compliance-by-design-lean-ea",
+    "title": "Compliance by Design: When the Evidence Is a Byproduct of the Work",
+    "description": "Compliance treated as a design requirement integrated into the engineering workflow produces an audit-ready state at every moment. Compliance by correction produces documents; compliance by design produces knowledge — and stable release cadence.",
+    "kicker": "Enterprise Architecture",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "process-architecture-for-regulated-industries-designing-for-compliance-and-flow.jpg"
+  },
+  {
+    "slug": "configuration-management-regulated-development",
+    "title": "Configuration Management in Regulated Development: The Discipline Behind Every Audit Answer",
+    "description": "Configuration management is the maintenance of a product's integrity throughout its lifecycle: identification, change control, status accounting and verification. Every audit question about 'the current state' is, underneath, a configuration management question.",
+    "kicker": "Configuration Management",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "configuration-management-radar-complex-change.jpg"
+  },
+  {
+    "slug": "digital-thread-aerospace",
+    "title": "The Digital Thread in Aerospace: Connecting Data from Concept to Retirement",
+    "description": "The digital thread connects every piece of engineering data across the lifecycle, so that the same fact does not have to be discovered, translated and re-entered at every phase boundary. In aerospace, where products live for decades, the thread is not a technology luxury but a lifecycle necessity.",
+    "kicker": "Aerospace Engineering",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "lean-product-development-high-integrity.jpg"
+  },
+  {
+    "slug": "digital-twin-compliance-evidence",
+    "title": "The Digital Twin as Compliance Evidence: From Concept to Field",
+    "description": "When the engineering environment is native data-first, the digital twin is not a visualization — it is the single source of truth carrying every requirement, decision and verification result across the lifecycle. An assessor sampling the twin verifies the product, not a document about it.",
+    "kicker": "Enterprise Architecture",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "digital-twin-of-the-organization.jpg"
+  },
+  {
+    "slug": "document-management-regulated-environments",
+    "title": "Document Management in Regulated Environments: Less Paper, More Integrity",
+    "description": "The shift from documents to documented information moved the focus from paper to integrity. Mature organizations treat document management as a system design problem: single source of truth, automated generation, version discipline — and waste elimination rather than document elimination.",
+    "kicker": "Management Systems",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "audit-prep-permanent-readiness.jpg"
+  },
+  {
+    "slug": "edgy-sense-making-tool",
+    "title": "EDGY as a Sense-Making Tool: One Language for Business, Experience and Architecture",
+    "description": "EDGY is not a delivery framework but a collaborative design language connecting identity, experience and architecture. Its value appears exactly where strategy and systems drift apart — and its limits are the inverse of its strength: it aligns decisions, it does not execute them.",
+    "kicker": "Enterprise Architecture",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "digital-twin-of-the-organization.jpg"
+  },
+  {
+    "slug": "first-time-right-engineering-quality-sprint",
+    "title": "First Time Right: Engineering Quality into the Sprint",
+    "description": "First-time-right is not a slogan but the measurable outcome of a well-designed engineering system: clear inputs, useful templates, early verification, automated deterministic checks, integrated data and a definition of done that includes the evidence.",
+    "kicker": "Delivery Excellence",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "fifteen-minute-release-velocity-rigor.jpg"
+  },
+  {
+    "slug": "high-velocity-engineering-engine",
+    "title": "The High-Velocity Engineering Engine: Lean EA, Lifecycle Backbone and Lean PDCA",
+    "description": "Velocity and integrity are outputs of the same architecture — or they are not. Lean enterprise architecture for direction, a lifecycle backbone for controlled execution and lean PDCA for evolution form an engine in which standards become real-time maturity indicators.",
+    "kicker": "Enterprise Architecture",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "lean-product-development-high-integrity.jpg"
+  },
+  {
+    "slug": "iso9001-seven-principles-quality-management-agile",
+    "title": "The Seven Quality Management Principles, Revisited for Agile Delivery",
+    "description": "The ISO 9001 principles are not corridor posters. Read through the lens of modern regulated development, they describe the social preconditions of compliant engineering — and every certification audit, at bottom, tests whether they hold.",
+    "kicker": "Quality Management",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "coaching-mindset-team-process-ownership.jpg"
+  },
+  {
+    "slug": "iso9001-standards-hierarchy-integrated-management",
+    "title": "ISO 9001 and the Standards Hierarchy: Building an Integrated Management System",
+    "description": "ISO 9001 provides governance, functional safety adds domain rigor, cybersecurity engineering adds threat management. Treating the three as silos triples the overhead; integrating them around a shared backbone cuts compliance cost without cutting rigor.",
+    "kicker": "Management Systems",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "audit-prep-permanent-readiness.jpg"
+  },
+  {
+    "slug": "open-source-toolchains-regulated-development",
+    "title": "Open Source Toolchains in Regulated Development: Zero License Cost Does Not Mean Zero Quality",
+    "description": "The myth that compliance requires expensive enterprise tools survives on a confusion between license price and evidence. Properly configured open source toolchains meet compliance requirements — the standards demand proof of trustworthiness, not purchase receipts.",
+    "kicker": "Toolchain Strategy",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "toolchain-evaluation-right-environment.jpg"
+  },
+  {
+    "slug": "ota-update-governance-safety-critical-systems",
+    "title": "OTA Update Governance for Safety-Critical Systems",
+    "description": "Over-the-air updates are a change to an operating configuration, a trust boundary and potentially a safety argument. Governance connects every update to its security context and safety impact — from build to field, with a tested rollback state.",
+    "kicker": "Cybersecurity Engineering",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "secure-by-architecture-embedding-iso-21434-thinking-into-development.jpg"
+  },
+  {
+    "slug": "pdca-agile-sprints-regulated-development",
+    "title": "PDCA and Agile Sprints: One Control Loop, Two Time Scales",
+    "description": "Sprint planning, daily execution, review and retrospective are the PDCA cycle at sprint speed. What agile ceremonies often lack is the evidence discipline of the check phase; what quality systems often lack is the cadence. Connected deliberately, they deliver both.",
+    "kicker": "Continuous Improvement",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "optimization-loops-fine-tuning-after-go-live.jpg"
+  },
+  {
+    "slug": "pdca-original-agile-cycle-regulated-development",
+    "title": "PDCA: The Original Agile Cycle in Regulated Development",
+    "description": "Plan-Do-Check-Act predates every agile framework by decades and is structurally identical to inspect-and-adapt. Layered onto agile practice with evidence generated by the work, it produces the improvement trail that ISO 9001 and ASPICE assessors ask for.",
+    "kicker": "Continuous Improvement",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "zero-waste-compliance-audit-evidence.jpg"
+  },
+  {
+    "slug": "risk-based-thinking-medtech-patient-safety",
+    "title": "Risk-Based Thinking in MedTech: From Compliance Artifact to Patient Safety Culture",
+    "description": "Risk management written at the end of development is a receipt, not an instrument. Risk-based thinking embedded in daily work retires dangerous uncertainties early, links mitigations to verifiable requirements and converts safety from a review outcome into a design input.",
+    "kicker": "MedTech Process",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "data-integrity-in-medtech-why-your-engineering-data-is-a-safety-artifact.jpg"
+  },
+  {
+    "slug": "risk-based-thinking-supplier-quality",
+    "title": "Risk-Based Thinking: From Compliance Exercise to Design Input",
+    "description": "Risk management performed as an end-of-cycle documentation exercise records decisions already made. Risk-based thinking performed as design input shapes the design while change is cheap — and the audit finds a system designed for safety rather than decorated for it.",
+    "kicker": "Quality Management",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "coaching-mindset-team-process-ownership.jpg"
+  },
+  {
+    "slug": "supplier-quality-global-supply-chain",
+    "title": "Supplier Quality in a Global Supply Chain: Relationship Management as Risk Control",
+    "description": "A product's integrity is only as strong as its weakest supplier — a hard technical fact in high-integrity supply chains. Supplier quality is designed through shared requirements, verified evidence and relationships mature enough to carry bad news early, not inspected in afterwards.",
+    "kicker": "Supplier Management",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "standardized-processes-distributed-teams.jpg"
+  },
+  {
+    "slug": "the-coaching-map-nine-steps",
+    "title": "The Coaching Map: Nine Steps from Analysis to Continuous Growth",
+    "description": "Process improvement in regulated engineering rarely fails for lack of motivation; it fails when the sequence of decisions is invisible. The nine-step coaching map makes that sequence explicit — analyse, implement, improve — while preserving room for professional judgement.",
+    "kicker": "Process Coaching",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "nine-step-coaching-map-analysis-improvement.jpg"
+  },
+  {
+    "slug": "three-pillars-integrated-management-systems",
+    "title": "The Three Pillars of Integrated Management Systems",
+    "description": "Quality, environmental and information security management share the same skeleton: policy, planning, support, operation, evaluation and improvement. Integrating them around the shared skeleton reduces duplication and makes cross-domain risks visible instead of falling into the gaps between registers.",
+    "kicker": "Management Systems",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "audit-prep-permanent-readiness.jpg"
+  },
+  {
+    "slug": "tool-qualification-trusting-engineering-environment",
+    "title": "Tool Qualification: Learning to Trust Your Engineering Environment",
+    "description": "Tool qualification is an evidence requirement, not an obligation to buy expensive certified tools. The standards ask whether each tool's output can be trusted for its intended use — and that question is answerable for any tool, commercial or open source, with classification, validation evidence and compensating measures.",
+    "kicker": "Functional Safety",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "toolchain-evaluation-right-environment.jpg"
+  },
+  {
+    "slug": "traceability-hidden-cost-aspice-audit",
+    "title": "Traceability: The Hidden Cost That Makes or Breaks an ASPICE Audit",
+    "description": "Bidirectional traceability is the structural backbone of any compliant development process — and its cost is invisible until someone asks for the links. Fragmented tools, manual effort and late discovery make it the most underestimated cost driver in regulated engineering.",
+    "kicker": "ASPICE Process",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "requirements-traceability-without-spaghetti-data.jpg"
+  },
+  {
+    "slug": "why-one-size-fits-all-fails-regulated-development",
+    "title": "Why One Size Fits All Fails in Regulated Development",
+    "description": "Choosing a delivery model for regulated engineering is a governance decision, not a popularity contest. Waterfall, PMI Disciplined Agile and EDGY each solve a different problem — the compliant organization assembles them deliberately per workstream.",
+    "kicker": "Smart Lean Process",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "a-process-maturity-journey-from-ad-hoc-to-institutionalized-excellence.jpg"
+  },
+  {
+    "slug": "zero-cost-toolchain-vision",
+    "title": "The Zero-Cost Toolchain Vision: Professional Engineering Without the License Treadmill",
+    "description": "A professional engineering environment can be built on open source foundations without recurring per-user license fees. The honest trade: cost shifts from licenses to owned capability — and capability appreciates while subscriptions accumulate.",
+    "kicker": "Toolchain Strategy",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "toolchain-consolidation-fewer-interfaces-less-risk.jpg"
+  },
+  {
+    "slug": "zero-defect-culture-iatf-aspice",
+    "title": "Zero-Defect Culture: What IATF 16949 and ASPICE Expect Together",
+    "description": "IATF 16949 and ASPICE approach zero defects from different sides — the management system and the process capability — and their demands converge on the same practices: prevention, evidence, escalation discipline and closed improvement loops. Together they define what a defect-free culture actually requires.",
+    "kicker": "Automotive Process",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "zero-technical-debt-clean-baseline.jpg"
+  },
+  {
+    "slug": "zero-waste-auditor-smart-lean-internal-audits",
+    "title": "The Zero-Waste Auditor: Smart Lean Internal Audits",
+    "description": "Internal audits stop being a periodic ordeal when the question changes from 'did everyone sign?' to 'does this control protect anything, and what would it cost if it failed?' Evidence generated by the workflow turns audit panic into permanent readiness.",
+    "kicker": "Audit Practice",
+    "date": "2026-10-09",
+    "dateLabel": "9 October 2026",
+    "hero": "zero-waste-compliance-audit-evidence.jpg"
+  },
+  {
+    "slug": "a-process-maturity-journey-from-ad-hoc-to-institutionalized-excellence",
+    "title": "A Process Maturity Journey: From Ad Hoc to Institutionalized Excellence",
+    "description": "Ad hoc speed and institutionalized control are often treated as opposites. They are not.",
+    "kicker": "beeNEO Smart Lean — Process Coaching Tools and Process",
+    "date": "2026-10-03",
+    "dateLabel": "3 October 2026",
+    "hero": "a-process-maturity-journey-from-ad-hoc-to-institutionalized-excellence.jpg"
+  },
+  {
+    "slug": "data-integrity-in-medtech-why-your-engineering-data-is-a-safety-artifact",
+    "title": "Data Integrity in MedTech: Why Your Engineering Data Is a Safety Artifact",
+    "description": "A medical device is not made safe by its physical design alone. Safety depends on the integrity of the evidence that explains why the design is acceptable, how its risks are controlled, and whether it continues to perform as intended....",
+    "kicker": "beeNEO Smart Lean — Product Portfolio",
+    "date": "2026-10-03",
+    "dateLabel": "3 October 2026",
+    "hero": "data-integrity-in-medtech-why-your-engineering-data-is-a-safety-artifact.jpg"
+  },
+  {
+    "slug": "from-consultant-dependent-to-self-reliant-transferring-capability",
+    "title": "From Consultant-Dependent to Self-Reliant: Transferring Capability",
+    "description": "External expertise can stabilize a critical process. It can also create a new operational risk if the organization cannot continue without it. In regulated environments, consultant dependency affects more than cost.",
+    "kicker": "beeNEO Smart Lean — Process Coaching Tools and Process",
+    "date": "2026-10-03",
+    "dateLabel": "3 October 2026",
+    "hero": "from-consultant-dependent-to-self-reliant-transferring-capability.jpg"
+  },
+  {
+    "slug": "measuring-coaching-impact-what-changes-after-a-process-intervention",
+    "title": "Measuring Coaching Impact: What Changes After a Process Intervention",
+    "description": "Workshops, training sessions, and approved process documents are visible outputs of a coaching intervention.",
+    "kicker": "beeNEO Smart Lean — Process Coaching Tools and Process",
+    "date": "2026-10-03",
+    "dateLabel": "3 October 2026",
+    "hero": "measuring-coaching-impact-what-changes-after-a-process-intervention.jpg"
+  },
+  {
+    "slug": "pilot-projects-and-learning-loops-de-risking-process-rollouts",
+    "title": "Pilot Projects and Learning Loops: De-risking Process Rollouts",
+    "description": "A controlled pilot creates a useful contradiction: change can move quickly while risk remains contained.",
+    "kicker": "beeNEO Smart Lean — Process Coaching Tools and Process",
+    "date": "2026-10-03",
+    "dateLabel": "3 October 2026",
+    "hero": "pilot-projects-and-learning-loops-de-risking-process-rollouts.jpg"
+  },
+  {
+    "slug": "process-architecture-for-regulated-industries-designing-for-compliance-and-flow",
+    "title": "Process Architecture for Regulated Industries: Designing for Compliance and Flow",
+    "description": "In regulated industries, processes must satisfy two requirements at the same time: they must demonstrate compliance with regulatory expectations and support actual operational flow.",
+    "kicker": "beeNEO Smart Lean — Process Coaching Tools and Process",
+    "date": "2026-10-03",
+    "dateLabel": "3 October 2026",
+    "hero": "process-architecture-for-regulated-industries-designing-for-compliance-and-flow.jpg"
+  },
+  {
+    "slug": "scaling-compliance-for-complex-systems-from-component-to-platform",
+    "title": "Scaling Compliance for Complex Systems: From Component to Platform",
+    "description": "A compliance approach that works for one product can become a constraint when the same engineering foundation serves multiple variants, customers, sites, or industries. The central challenge is not simply producing more documentation.",
+    "kicker": "beeNEO Smart Lean — Product Portfolio",
+    "date": "2026-10-03",
+    "dateLabel": "3 October 2026",
+    "hero": "scaling-compliance-for-complex-systems-from-component-to-platform.jpg"
+  },
+  {
+    "slug": "secure-by-architecture-embedding-iso-21434-thinking-into-development",
+    "title": "Secure by Architecture: Embedding ISO 21434 Thinking into Development",
+    "description": "Cybersecurity is not a verification activity added at the end of development. It is an architectural concern that shapes system boundaries, interfaces, data flows, update mechanisms, and supplier responsibilities from the first design decis...",
+    "kicker": "beeNEO Smart Lean — Product Portfolio",
+    "date": "2026-10-03",
+    "dateLabel": "3 October 2026",
+    "hero": "secure-by-architecture-embedding-iso-21434-thinking-into-development.jpg"
+  },
+  {
+    "slug": "stakeholder-alignment-getting-leadership-buy-in-for-process-change",
+    "title": "Stakeholder Alignment: Getting Leadership Buy-In for Process Change",
+    "description": "Process change rarely fails because of missing methods. More often, it fails because leadership support is assumed rather than established.",
+    "kicker": "beeNEO Smart Lean — Process Coaching Tools and Process",
+    "date": "2026-10-03",
+    "dateLabel": "3 October 2026",
+    "hero": "stakeholder-alignment-getting-leadership-buy-in-for-process-change.jpg"
+  },
+  {
+    "slug": "sustaining-improvement-preventing-process-regression-over-time",
+    "title": "Sustaining Improvement: Preventing Process Regression Over Time",
+    "description": "Improvement creates value only when it survives the conditions that originally created the need for change. A revised procedure, clearer review step, or better handover process is not yet an operational capability.",
+    "kicker": "beeNEO Smart Lean — Process Coaching Tools and Process",
+    "date": "2026-10-03",
+    "dateLabel": "3 October 2026",
+    "hero": "sustaining-improvement-preventing-process-regression-over-time.jpg"
+  },
+  {
+    "slug": "the-human-side-of-deployment-training-communication-and-support",
+    "title": "The Human Side of Deployment: Training, Communication, and Support",
+    "description": "Successful process deployment is not primarily a technical installation. It is a change in how people make decisions, complete tasks, record evidence, and coordinate with others.",
+    "kicker": "beeNEO Smart Lean — Process Coaching Tools and Process",
+    "date": "2026-10-03",
+    "dateLabel": "3 October 2026",
+    "hero": "the-human-side-of-deployment-training-communication-and-support.jpg"
+  },
+  {
+    "slug": "the-verification-strategy-proving-your-system-does-what-it-claims",
+    "title": "The Verification Strategy: Proving Your System Does What It Claims",
+    "description": "A system is not verified because it passed a final test. It is verified when objective evidence shows that the realized product conforms to its approved requirements, under a defined configuration and within agreed acceptance criteria....",
+    "kicker": "beeNEO Smart Lean — Product Portfolio",
+    "date": "2026-10-03",
+    "dateLabel": "3 October 2026",
+    "hero": "the-verification-strategy-proving-your-system-does-what-it-claims.jpg"
+  },
+  {
+    "slug": "coaching-mindset-team-process-ownership",
+    "title": "The Coaching Mindset: Helping Teams Own Their Processes",
+    "description": "Why process ownership is transferred through decisions and evidence routines rather than training — and how to tell whether a team is genuinely self-reliant.",
+    "kicker": "Process Coaching",
+    "date": "2026-10-02",
+    "dateLabel": "2 October 2026",
+    "hero": "coaching-mindset-team-process-ownership.jpg"
+  },
+  {
+    "slug": "toolchain-evaluation-right-environment",
+    "title": "Toolchain Evaluation: Choosing the Right Environment for Your Process",
+    "description": "How to assess a development environment against the process it must support — before licence costs and integrations decide for you.",
+    "kicker": "Process Coaching",
+    "date": "2026-09-29",
+    "dateLabel": "29 September 2026",
+    "hero": "toolchain-evaluation-right-environment.jpg"
+  },
+  {
+    "slug": "standardized-processes-distributed-teams",
+    "title": "Standardized Processes for Distributed Teams: Consistency Across Sites",
+    "description": "How distributed engineering teams achieve cross-site consistency with common definitions, one evidence model and explicit local decision rights.",
+    "kicker": "Process Coaching",
+    "date": "2026-09-27",
+    "dateLabel": "27 September 2026",
+    "hero": "standardized-processes-distributed-teams.jpg"
+  },
+  {
+    "slug": "skills-gap-analysis-engineering-competence-control",
+    "title": "Skills Gap Analysis for Engineering Teams: Competence as a Control",
+    "description": "Why competence is a process control in regulated engineering and how to run a skills-gap analysis that produces closable, evidence-backed actions.",
+    "kicker": "Process Coaching",
+    "date": "2026-09-25",
+    "dateLabel": "25 September 2026",
+    "hero": "skills-gap-analysis-engineering-competence-control.jpg"
+  },
+  {
+    "slug": "optimization-loops-fine-tuning-after-go-live",
+    "title": "Optimization Loops: Fine-Tuning Processes After Go-Live",
+    "description": "Why process optimisation after go-live needs a bounded scope, an owner with decision rights, a baseline metric and a re-measurement rule.",
+    "kicker": "Process Excellence",
+    "date": "2026-09-21",
+    "dateLabel": "21 September 2026",
+    "hero": "optimization-loops-fine-tuning-after-go-live.jpg"
+  },
+  {
+    "slug": "overcoming-barriers-process-initiatives",
+    "title": "Overcoming Barriers: Why Process Initiatives Stall and How to Unblock Them",
+    "description": "Why stalled process initiatives are system signals, and how to remove barriers related to purpose, effort, scale, ownership, feedback, and measurement.",
+    "kicker": "Process Coaching",
+    "date": "2026-09-15",
+    "dateLabel": "15 September 2026",
+    "hero": "overcoming-barriers-process-initiatives.jpg"
+  },
+  {
+    "slug": "findings-to-roadmap-audit-results-actionable-plans",
+    "title": "From Findings to Roadmap: Turning Audit Results into Actionable Plans",
+    "description": "How audit findings become sequenced decisions, measurable outcomes, and manageable work instead of remaining open corrective actions.",
+    "kicker": "Process Excellence",
+    "date": "2026-09-13",
+    "dateLabel": "13 September 2026",
+    "hero": "findings-to-roadmap-audit-results-actionable-plans.jpg"
+  },
+  {
+    "slug": "zero-technical-debt-clean-baseline",
+    "title": "Zero Technical Debt: Keeping the Baseline Clean for Innovation",
+    "description": "How technical debt grows from fragmented data and reactive compliance — and what an architecture that prevents it looks like.",
+    "kicker": "Systems Engineering",
+    "date": "2026-09-05",
+    "dateLabel": "5 September 2026",
+    "hero": "zero-technical-debt-clean-baseline.jpg"
+  },
+  {
+    "slug": "finding-the-gap-iso-gap-identification-hidden-risk",
+    "title": "Finding the Gap: How ISO Gap Identification Reveals Hidden Risk",
+    "description": "Why a useful ISO gap analysis compares requirements, defined practice, execution, and evidence rather than searching only for missing documents.",
+    "kicker": "Process Excellence",
+    "date": "2026-09-04",
+    "dateLabel": "4 September 2026",
+    "hero": "finding-the-gap-iso-gap-identification-hidden-risk.jpg"
+  },
+  {
+    "slug": "nine-step-coaching-map-analysis-improvement",
+    "title": "The Nine-Step Coaching Map: A Structured Path from Analysis to Improvement",
+    "description": "How a nine-step coaching map turns observed process problems into sustained capability across regulated engineering.",
+    "kicker": "Process Coaching",
+    "date": "2026-09-04",
+    "dateLabel": "4 September 2026",
+    "hero": "nine-step-coaching-map-analysis-improvement.jpg"
+  },
+  {
+    "slug": "requirements-traceability-without-spaghetti-data",
+    "title": "Requirements Traceability Without Spaghetti Data",
+    "description": "Why traceability becomes useful when it is generated by the engineering data model rather than assembled by hand before every audit.",
+    "kicker": "Systems Engineering",
+    "date": "2026-09-03",
+    "dateLabel": "3 September 2026",
+    "hero": "requirements-traceability-without-spaghetti-data.jpg"
+  },
+  {
+    "slug": "configuration-management-radar-complex-change",
+    "title": "Configuration Management as a Radar for Complex Change",
+    "description": "Configuration management gives high-integrity engineering organisations visibility into the impact of every change before it becomes a failure.",
+    "kicker": "Systems Engineering",
+    "date": "2026-09-01",
+    "dateLabel": "1 September 2026",
+    "hero": "configuration-management-radar-complex-change.jpg"
+  },
+  {
+    "slug": "audit-prep-permanent-readiness",
+    "title": "From Audit Prep to Permanent Readiness: A Practical Transition Path",
+    "description": "Why audit panic is an architecture problem, and how a pilot value stream moves an organisation to permanent audit readiness.",
+    "kicker": "Process Excellence",
+    "date": "2026-08-23",
+    "dateLabel": "23 August 2026",
+    "hero": "audit-prep-permanent-readiness.jpg"
+  },
+  {
+    "slug": "fifteen-minute-release-velocity-rigor",
+    "title": "The 15-Minute Release: What Velocity Looks Like in High-Integrity Contexts",
+    "description": "Why velocity in safety-critical engineering is not the enemy of rigor — it is the result of removing waste from a process that is already rigorous. A historical internal benchmark, not a promised result.",
+    "kicker": "Process Excellence",
+    "date": "2026-08-23",
+    "dateLabel": "23 August 2026",
+    "hero": "fifteen-minute-release-velocity-rigor.jpg"
+  },
+  {
+    "slug": "lean-product-development-high-integrity",
+    "title": "Lean Product Development for High-Integrity Hardware and Software",
+    "description": "How lean product development treats the hardware–software integration as the core challenge and makes integration points lean.",
+    "kicker": "Product Development",
+    "date": "2026-08-23",
+    "dateLabel": "23 August 2026",
+    "hero": "lean-product-development-high-integrity.jpg"
+  },
+  {
+    "slug": "toolchain-consolidation-fewer-interfaces-less-risk",
+    "title": "Toolchain Consolidation: Fewer Tools, Fewer Interfaces, Less Risk",
+    "description": "Why toolchain consolidation is a risk-reduction strategy that reduces interfaces, simplifies audits, and establishes one source of truth.",
+    "kicker": "Open Source Toolchain",
+    "date": "2026-08-22",
+    "dateLabel": "22 August 2026",
+    "hero": "toolchain-consolidation-fewer-interfaces-less-risk.jpg"
+  },
+  {
+    "slug": "digital-twin-of-the-organization",
+    "title": "The Digital Twin of an Organization: Why Your Enterprise Needs a Living Model",
+    "description": "A living model of capabilities, processes and tools gives regulated organizations audit readiness, impact analysis and gap visibility on demand.",
+    "kicker": "Enterprise Architecture",
+    "date": "2026-07-24",
+    "dateLabel": "24 July 2026",
+    "hero": "digital-twin-of-the-organization.jpg"
+  },
+  {
+    "slug": "zero-waste-compliance-audit-evidence",
+    "title": "Zero-Waste Compliance: How to Build Audit Evidence Without Creating Process Bloat",
+    "description": "Compliance evidence as a byproduct of engineering work: capture at the source, automate the obvious, generate rather than author.",
+    "kicker": "Process Excellence",
+    "date": "2026-07-24",
+    "dateLabel": "24 July 2026",
+    "hero": "zero-waste-compliance-audit-evidence.jpg"
+  }
+]
